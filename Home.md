@@ -1,6 +1,6 @@
 Welcome to the oracle-follower wiki!
 
-# Story Points
+# Velocity
 0 (20200309-15) 6point
 
 # Product Images
