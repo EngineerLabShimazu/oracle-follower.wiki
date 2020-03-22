@@ -6,6 +6,7 @@ Welcome to the oracle-follower wiki!
 | ---- | ---- | ---- |
 |  0  |  20200309-15  |  6  |
 |  0  |  20200316-20  |  5  |
+|  0  |  20200323-27  |    |
 
 # Product Images
 
