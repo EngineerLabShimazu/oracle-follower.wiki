@@ -5,6 +5,7 @@ Welcome to the oracle-follower wiki!
 |  sprint  |  term  |  velocity
 | ---- | ---- | ---- |
 |  0  |  20200309-15  |  6  |
+|  0  |  20200316-20  |  5  |
 
 # Product Images
 
